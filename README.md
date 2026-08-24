@@ -2,6 +2,9 @@
 
 A Pebble smartwatch + Android companion app that helps you find your phone using Bluetooth signal strength (RSSI). The watch displays a radar-style interface showing how close you are to your phone — no GPS needed, just BLE signal strength.
 
+> ### Download
+> [📱 Android APK](dist/phone-finder.apk) · [⌚ Pebble App (.pbw)](dist/phone-finder.pbw)
+
 ![Android App](screenshots/android-app.jpg)
 ![Pebble Watch App](screenshots/pebble-watch.png)
 
