@@ -1,0 +1,22 @@
+{
+  "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "shortName": "Phone Finder",
+  "longName": "Shrine Phone Finder",
+  "companyName": "Hermes",
+  "versionLabel": "1.0",
+  "sdkVersion": "3",
+  "targetPlatforms": ["aplite", "diorite"],
+  "watchapp": {
+    "watchface": false
+  },
+  "appKeys": {
+    "KEY_RSSI": 0,
+    "KEY_STRENGTH": 1,
+    "KEY_STATUS": 2,
+    "KEY_DIRECTION": 3
+  },
+  "resources": {
+    "media": []
+  },
+  "capabilities": []
+}

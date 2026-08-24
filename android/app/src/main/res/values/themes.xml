@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.PhoneFinder" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#FF6B35</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>
